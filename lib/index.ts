@@ -5,7 +5,7 @@ import * as ieee754 from 'ieee754';
 // Primitive types
 
 function dv(array: Uint8Array) {
-  return new DataView(array.buffer, array.byteOffset);
+  return new DataView(array.buffer, array.byteOffset, array.byteLength);
 }
 
 // Scratch view used to inspect the bits of a JavaScript double.

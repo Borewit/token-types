@@ -58,7 +58,7 @@
     "vitest": "^5.1.2"
   },
   "dependencies": {
-    "@borewit/text-codec": "^0.2.3",
+    "@borewit/text-codec": "^1.0.0",
     "@tokenizer/token": "^1.0.0",
     "ieee754": "^1.2.1"
   },

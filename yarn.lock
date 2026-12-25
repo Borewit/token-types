@@ -187,10 +187,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@borewit/text-codec@npm:^0.2.3":
-  version: 0.2.3
-  resolution: "@borewit/text-codec@npm:0.2.3"
-  checksum: 10c0/535ead5e89ca7c4493e243ba63c8504587502c23417e4effc034a16e6092009b05de6333f4f3a47f795563663cbef7ed34564f08555fb288bc04e6fb27a25e34
+"@borewit/text-codec@npm:^1.0.0":
+  version: 1.0.0
+  resolution: "@borewit/text-codec@npm:1.0.0"
+  checksum: 10c0/ecf12d204d1888e2f2bbd134eb491e2d89cfe5fba8b683143422d4ee60a3d834d1549e1543a3ac0eebdddb3414c624754d79476a0346d836e2fbe519f32649d6
   languageName: node
   linkType: hard
 
@@ -2982,7 +2982,7 @@ __metadata:
   resolution: "token-types@workspace:."
   dependencies:
     "@biomejs/biome": "npm:2.6.11"
-    "@borewit/text-codec": "npm:^0.2.3"
+    "@borewit/text-codec": "npm:^1.0.0"
     "@tokenizer/token": "npm:^1.0.0"
     "@types/node": "npm:^26.6.12"
     "@vitest/coverage-v8": "npm:^5.1.2"

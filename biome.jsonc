@@ -95,6 +95,7 @@
       "vitest.config.ts",
       "lib/**/*.ts",
       "test/**/*.ts",
+      "*.md",
       "!**/*.d.ts"
     ]
   }

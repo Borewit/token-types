@@ -45,7 +45,7 @@
     "url": "https://github.com/Borewit/token-types/issues"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@types/node": "^26.6.12",
     "@vitest/coverage-v8": "^5.1.2",
     "del-cli": "^8.0.1",
